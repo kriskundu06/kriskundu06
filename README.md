@@ -1,7 +1,7 @@
 # 👋 Hey, I'm Krishanu Kundu!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=700&lines=Computer+Science+Undergraduate;AI+%2F+ML+%7C+Data+Science;LLM+Engineering+%7C+Reinforcement+Learning;Building+Intelligent+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&width=750&lines=Krishanu+Kundu;Computer+Science+Undergraduate;AI+%2F+ML+%7C+Data+Science;LLM+Engineering+%7C+Reinforcement+Learning;Building+Intelligent+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,23 +12,24 @@
 
 ## 👨‍💻 About Me
 
-I'm **Krishanu Kundu**, a Computer Science and Engineering undergraduate.
+I'm **Krishanu Kundu**, a Computer Science and Engineering undergraduate specializing in Data Science at **KIIT University**.
+
 I'm passionate about developing intelligent systems at the intersection of **Artificial Intelligence, Machine Learning, Data Science and Software Engineering**.
-My interests include building AI-powered applications, experimenting with LLM architectures, developing predictive models and designing scalable backend systems.
+
+My interests include building AI-powered applications, experimenting with LLM architectures, developing predictive models, exploring reinforcement learning and designing scalable backend systems.
+
+
 **Areas of Interest:** AI Engineering | ML Engineering | Data Science | LLM Engineering | AI Security | Backend Development
+
+---
 
 ## 🎓 Education
 
-**Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar**
+**Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar**, Degree: B.Tech CSE (2024-2028)
+CGPA: **8.56/10**
 
-- Degree: Bachelor of Technology (B.Tech.)
-- Branch: Computer Science and Engineering
-- Duration: August 2024 – May 2028
-- CGPA: **8.56/10**
+**Delhi Public School, Panvel, Navi Mumbai**, Class XII : 88%, Class X (CBSE): 95%
 
-**Delhi Public School, Panvel, Navi Mumbai**
-- Class XII (CBSE – PCMCS): 88%
-- Class X (CBSE): 95%
 ---
 
 ## 🛠️ Tech Stack
@@ -55,7 +56,7 @@ My interests include building AI-powered applications, experimenting with LLM ar
 ![RAG](https://img.shields.io/badge/RAG-7B61FF?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
 ![Gymnasium](https://img.shields.io/badge/Gymnasium-0081A7?style=flat-square)
-**Reinforcement Learning:** A2C · PPO · Gymnasium · Stable-Baselines3
+![Stable-Baselines3](https://img.shields.io/badge/Stable--Baselines3-333333?style=flat-square)
 
 ### 📊 Data Science & Analytics
 

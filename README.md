@@ -12,19 +12,9 @@
 
 ## 👨‍💻 About Me
 
-I'm **Krishanu Kundu**, a Computer Science and Engineering undergraduate specializing in Data Science at KIIT University.
-
+I'm **Krishanu Kundu**, a Computer Science and Engineering undergraduate.
 I'm passionate about developing intelligent systems at the intersection of **Artificial Intelligence, Machine Learning, Data Science and Software Engineering**.
-
 My interests include building AI-powered applications, experimenting with LLM architectures, developing predictive models and designing scalable backend systems.
-
-- 🤖 Exploring Machine Learning, Deep Learning, LLMs and Reinforcement Learning.
-- 🧠 Building RAG pipelines, AI agents and LLM security applications.
-- 📊 Interested in predictive analytics, financial modelling and data-driven decision-making.
-- 🌐 Developing backend systems and full-stack applications.
-- ☁️ Exploring cloud infrastructure and scalable application deployment.
-- 💡 Solved 200+ coding problems across LeetCode and HackerRank.
-
 **Areas of Interest:** AI Engineering | ML Engineering | Data Science | LLM Engineering | AI Security | Backend Development
 
 ## 🎓 Education
@@ -33,15 +23,12 @@ My interests include building AI-powered applications, experimenting with LLM ar
 
 - Degree: Bachelor of Technology (B.Tech.)
 - Branch: Computer Science and Engineering
-- Specialization: Data Science
 - Duration: August 2024 – May 2028
 - CGPA: **8.56/10**
 
 **Delhi Public School, Panvel, Navi Mumbai**
-
 - Class XII (CBSE – PCMCS): 88%
 - Class X (CBSE): 95%
-
 ---
 
 ## 🛠️ Tech Stack
@@ -68,8 +55,6 @@ My interests include building AI-powered applications, experimenting with LLM ar
 ![RAG](https://img.shields.io/badge/RAG-7B61FF?style=flat-square)
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
 ![Gymnasium](https://img.shields.io/badge/Gymnasium-0081A7?style=flat-square)
-![Stable Baselines3](https://img.shields.io/badge/Stable--Baselines3-333333?style=flat-square)
-
 **Reinforcement Learning:** A2C · PPO · Gymnasium · Stable-Baselines3
 
 ### 📊 Data Science & Analytics
@@ -103,74 +88,6 @@ My interests include building AI-powered applications, experimenting with LLM ar
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 1. FinOpera – Financial Due Diligence Platform
-
-An AI-powered financial due diligence platform designed to automate financial document analysis and risk assessment.
-
-- Automated financial statement extraction, ratio analysis and risk assessment.
-- Implemented document-isolated RAG using ChromaDB and Gemini.
-- Integrated SHA-256 fingerprinting and semantic caching.
-- Reduced repeated-query latency by **99.70% (15.632s to 47ms)**.
-
-**Focus:** Generative AI · RAG · Financial Analytics · Backend Engineering
-
-### 2. InvestFolio – RL-Based Portfolio Manager
-
-A reinforcement learning-based portfolio optimization system for dynamic asset allocation.
-
-- Developed A2C, PPO and SAC-based portfolio optimization agents using Gymnasium.
-- Dynamically allocates capital across 5 asset classes using 40 engineered financial features.
-- Achieved 84.62% cumulative returns and 22.68% CAGR in historical backtesting.
-- Recorded a 2.38 Sharpe ratio and -5.51% maximum drawdown over 2023–2025.
-
-**Focus:** Reinforcement Learning · Quantitative Finance · Python · Financial Modelling
-
-### 3. TrakCyclon – Cyclone Track Prediction System
-
-An ML-powered cyclone trajectory prediction system for the North Indian Ocean.
-
-- Developed an XGBoost-based prediction model using historical meteorological data.
-- Engineered cyclone movement features for trajectory forecasting.
-- Achieved mean track errors of:
-  - 6-hour forecast: **25.02 km**
-  - 12-hour forecast: **56.45 km**
-  - 24-hour forecast: **131.15 km**
-- Outperformed fixed-horizon baseline models.
-
-**Focus:** Machine Learning · XGBoost · Predictive Modelling · Data Science
-
-### 4. AI Security Arena – Adversarial LLM Security Testing
-
-An interactive Red Team vs. Blue Team environment for testing security vulnerabilities in LLM-powered agents.
-
-- Simulates prompt injection, roleplay, obfuscation and multi-turn adversarial attacks.
-- Implements 7 defense layers covering injection detection, encoding normalization and access control.
-- Includes behavioral lockouts, output DLP and an air-gapped zero-knowledge vault.
-- Supports live LLM security testing.
-
-**Focus:** AI Security · LLMs · Adversarial Testing · Application Security
-
----
-
-## 🏆 Certifications & Achievements
-
-- **Microsoft AI & ML Engineering Professional Certificate**
-  - Completed five courses covering ML fundamentals, advanced algorithms, deep learning, NLP, Generative AI and AI agents.
-  - Hands-on model development and deployment using Azure.
-
-- **AWS Academy Graduate – Cloud Foundations**
-  - Training in EC2, S3, VPC, IAM, CloudWatch, cloud architecture and security.
-
-- **Deloitte Data Analytics Job Simulation**
-  - Created a Tableau dashboard and used Excel for data classification and business insights.
-
-- **Competitive Programming**
-  - Solved 200+ coding problems across LeetCode and HackerRank.
 
 ---
 

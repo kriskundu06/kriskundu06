@@ -105,10 +105,11 @@ CGPA: **8.56/10**
   <img src="https://streak-stats.demolab.com?user=kriskundu06&hide_border=true&background=0D1117&ring=F75C7E&fire=F75C7E&currStreakLabel=F75C7E&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Contribution Streak" />
 </p>
 
-## 📈 Contribution Activity
+
+## 🐍 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kriskundu06&bg_color=0D1117&color=C9D1D9&line=F75C7E&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity" />
+  <img src="https://raw.githubusercontent.com/kriskundu06/kriskundu06/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 </p>
 
 ---
